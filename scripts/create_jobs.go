@@ -21,6 +21,9 @@ type JobBody struct {
 	Delay    int     `json:"delay"`
 }
 
+type JobNo struct {
+num int}
+
 func submitJob(priority string, count int) {
 	url := "http://localhost:8000/apis/v1/submit-job"
 
